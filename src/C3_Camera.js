@@ -3,6 +3,12 @@ import * as THREE from '../libs/three/build/three.module.js'
 export class C3_Camera {
    constructor() {
       this.object = new THREE.PerspectiveCamera(45, 0, 1, 1000)
+      this.object.rotation.order = 'YXZ';
+   }
+
+   parent(to) {
+      var parentTo = to.mesh || to
+      parentTo.add(this.object)
    }
 
    getWorldPosition() {
@@ -20,6 +26,14 @@ export class C3_Camera {
 
    setPosition(x, y, z) {
       this.object.position.set(x, y, z)
+   }
+
+   setPositionVec(vec) {
+      this.object.position.set(vec.x, vec.y, vec.z)
+   }
+
+   setRotationVec(vec) {
+      this.object.rotation.set(vec.x, vec.y, vec.z)
    }
 
    setFar(far) {
