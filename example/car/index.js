@@ -31,10 +31,10 @@ c3.init({
       c3.camera.setPosition(0, 0, -10) // front
       c3.camera.lookAt(0, 0, 0)
       this.objects.create(c3.types.light)
-      this.objects.create(c3.types.ground, { position: new c3.Vector(0, -3, 0)})
-      this.objects.create(c3.types.car, { position: new c3.Vector(0, 0, 0)})
-      // this.objects.create(c3.types.ramp, { position: new c3.Vector(0, -2.5, 0) })
-      this.objects.create(c3.types.box, { position: new c3.Vector(-0.5, -2.5, 0)})
+      this.objects.create(c3.types.ground, { position: c3.Vector(0, -3, 0)})
+      this.objects.create(c3.types.car, { position: c3.Vector(0, 0, 0)})
+      // this.objects.create(c3.types.ramp, { position: c3.Vector(0, -2.5, 0) })
+      this.objects.create(c3.types.box, { position: c3.Vector(-0.5, -2.5, 0)})
       c3.physics.debug = true
    },
    

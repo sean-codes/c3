@@ -27,7 +27,7 @@ export class ObjectPlayer extends c3.Object {
    create({ pos }) {
       this.setPositionVec(pos)
       this.speed = 4
-      // this.manualSpeed = new c3.Vector(0, 0)
+      // this.manualSpeed = c3.Vector(0, 0)
    }
 
    step() {

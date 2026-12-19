@@ -33,7 +33,7 @@ export class ObjectPlayer extends c3.Object {
 
       // spin the player, yaw the camera
       this.setRotation(0, this.yaw, 0)
-      c3.camera.setRotationVec(new c3.Vector(this.pitch, 0, 0))
+      c3.camera.setRotationVec(c3.Vector(this.pitch, 0, 0))
    }
 
    keyboardMove() {

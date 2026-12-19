@@ -21,7 +21,7 @@ export class ObjectCamera extends c3.Object {
    create({ pos }) {
       this.zoom = 15
       this.setPositionVec(pos)
-      this.lookAt(new c3.Vector(0, 0, 0))
+      this.lookAt(c3.Vector(0, 0, 0))
       
       window.addEventListener('mousewheel', (e) => {
          this.xRot.rotation.x += e.deltaY/100
@@ -60,11 +60,11 @@ export class ObjectCamera extends c3.Object {
       }
       
       if (c3.keyboard.check(KEYMAP.flyUp).held) {
-         this.moveVec(new c3.Vector(0, 1, 0))
+         this.moveVec(c3.Vector(0, 1, 0))
       }
       
       if (c3.keyboard.check(KEYMAP.flyDown).held) {
-         this.moveVec(new c3.Vector(0, -1, 0))
+         this.moveVec(c3.Vector(0, -1, 0))
       }
       
       const objects = c3.mouse.raycast()
@@ -92,12 +92,12 @@ export class ObjectCamera extends c3.Object {
 
       if (c3.mouse.isDown()) {
 
-         // const newObject = c3.objects.create(c3.types.model, { pos: new c3.Vector(0, 0, 0) })
+         // const newObject = c3.objects.create(c3.types.model, { pos: c3.Vector(0, 0, 0) })
       }
 
       if (c3.keyboard.check(KEYMAP.add).down) {
          console.log('done')
-         const newObject = c3.objects.create(c3.types.model, { pos: new c3.Vector(0, 0, 0) })
+         const newObject = c3.objects.create(c3.types.model, { pos: c3.Vector(0, 0, 0) })
          // c3.transform.attach(newObject)
       }
       

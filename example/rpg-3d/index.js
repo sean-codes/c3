@@ -132,7 +132,7 @@ c3.init({
       c3.objects.create(c3.types.AmbientLight)
       c3.objects.create(c3.types.DirectionalLight)
 
-      const player = c3.objects.create(c3.types.Player, { pos: new c3.Vector(0, 5, 0) })
+      const player = c3.objects.create(c3.types.Player, { pos: c3.Vector(0, 5, 0) })
       c3.objects.create(c3.types.Ground)
 
       // for (let i = 0; i < 40; i++) {
@@ -145,15 +145,15 @@ c3.init({
       // 
       for (let x = 0; x < 2; x++) {
          for (let y = 0; y < 2; y++) {
-            c3.objects.create(c3.types.Dragon, { pos: new c3.Vector(15+x*6, 2, -15+y*6) })
+            c3.objects.create(c3.types.Dragon, { pos: c3.Vector(15+x*6, 2, -15+y*6) })
          }
       }
       
-      c3.objects.create(c3.types.Cylinder, { pos: new c3.Vector(0, 10, 10)})
+      c3.objects.create(c3.types.Cylinder, { pos: c3.Vector(0, 10, 10)})
       // // 
-      c3.objects.create(c3.types.Platform, { pos: new c3.Vector(-15, 3, -15) })
-      // c3.objects.create(c3.types.Platform, { pos: new c3.Vector(-20, 6, -15) })
-      // c3.objects.create(c3.types.Target, { pos: new c3.Vector(-8, 4, 8) })
+      c3.objects.create(c3.types.Platform, { pos: c3.Vector(-15, 3, -15) })
+      // c3.objects.create(c3.types.Platform, { pos: c3.Vector(-20, 6, -15) })
+      // c3.objects.create(c3.types.Target, { pos: c3.Vector(-8, 4, 8) })
    },
 
    step: function(c3) {

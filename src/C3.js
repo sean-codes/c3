@@ -54,6 +54,7 @@ export class C3 {
       this.mesh = new C3_Mesh(this)
       this.mouse = new C3_Mouse(this)
       this.storage = new C3_Storage(this)
+      this.canvas = null
       this.THREE = THREE
       this.CANNON = CANNON
       this.const = constants

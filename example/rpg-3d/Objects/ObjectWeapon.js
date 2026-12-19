@@ -22,7 +22,7 @@ export class ObjectWeapon extends c3.Object {
    }
    
    create({ pos, parent }) {
-      this.setPositionVec(new c3.Vector(0, 2.25, 0))
+      this.setPositionVec(c3.Vector(0, 2.25, 0))
       this.parent = parent
    }
    

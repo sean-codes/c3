@@ -32,7 +32,7 @@ c3.init({
       this.mesh.setMaterialType(this.const.MaterialTypePhong)
       this.objects.create(c3.types.light)
       this.objects.create(c3.types.grid)
-      this.objects.create(c3.types.camera, { pos: new c3.Vector(30, 30, 30)})
+      this.objects.create(c3.types.camera, { pos: c3.Vector(30, 30, 30)})
       
       const startTime = Date.now()
       
@@ -45,8 +45,8 @@ c3.init({
             const yPos = (offsetX) + y * space
             for (let x = 0; x < count; x++) {
                const xPos = (offsetX) + x * space
-               // this.objects.create(c3.types.model, { pos: new c3.Vector(xPos, 0, 0) })
-               c3.objects.create(c3.types.model, { pos: new c3.Vector(xPos, yPos, zPos) })
+               // this.objects.create(c3.types.model, { pos: c3.Vector(xPos, 0, 0) })
+               c3.objects.create(c3.types.model, { pos: c3.Vector(xPos, yPos, zPos) })
             }
          }
       }

@@ -37,16 +37,16 @@ export class ObjectCar extends c3.Object {
    // }
    
    create() {
-      this.currentSpeed = new c3.Vector(0, 0)
+      this.currentSpeed = c3.Vector(0, 0)
       this.direction = 0
       this.accel = 0
       this.turn = 0
       this.maxSpeed = 0.1
 
-      this.wheelFL = c3.objects.create(c3.types.wheel, { side: 1, position: new c3.Vector(0.5, 0, -CAR_LENGTH)})
-      this.wheelFR = c3.objects.create(c3.types.wheel, { side: -1, position: new c3.Vector(-0.5, 0, -CAR_LENGTH)})
-      this.wheelRL = c3.objects.create(c3.types.wheel, { side: 1, position: new c3.Vector(0.5, 0, 0)})
-      this.wheelRR = c3.objects.create(c3.types.wheel, { side: -1, position: new c3.Vector(-0.5, 0, 0)})
+      this.wheelFL = c3.objects.create(c3.types.wheel, { side: 1, position: c3.Vector(0.5, 0, -CAR_LENGTH)})
+      this.wheelFR = c3.objects.create(c3.types.wheel, { side: -1, position: c3.Vector(-0.5, 0, -CAR_LENGTH)})
+      this.wheelRL = c3.objects.create(c3.types.wheel, { side: 1, position: c3.Vector(0.5, 0, 0)})
+      this.wheelRR = c3.objects.create(c3.types.wheel, { side: -1, position: c3.Vector(-0.5, 0, 0)})
    }
 
    step() {
@@ -144,8 +144,8 @@ export class ObjectCar extends c3.Object {
       var dir = this.getDirection()
       var faxel = dir.clone().multiplyScalar(CAR_LENGTH).add(pos)
 
-      var left = dir.clone().applyAxisAngle(new c3.Vector(0, 1, 0), c3.math.radian(90)).multiplyScalar(CAR_WIDTH/2)
-      var right = dir.applyAxisAngle(new c3.Vector(0, 1, 0), c3.math.radian(-90)).multiplyScalar(CAR_WIDTH/2)
+      var left = dir.clone().applyAxisAngle(c3.Vector(0, 1, 0), c3.math.radian(90)).multiplyScalar(CAR_WIDTH/2)
+      var right = dir.applyAxisAngle(c3.Vector(0, 1, 0), c3.math.radian(-90)).multiplyScalar(CAR_WIDTH/2)
 
       var wFRPos = faxel.clone().sub(left)
       var wFLPos = faxel.clone().add(left)

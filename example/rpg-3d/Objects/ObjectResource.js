@@ -26,7 +26,7 @@ export class ObjectResource extends c3.Object {
    }
    
    create() {
-      const randomPos = c3.math.randomPointFromPoint(new c3.Vector(0, 0, 0), c3.math.randomRange(40, 100))
+      const randomPos = c3.math.randomPointFromPoint(c3.Vector(0, 0, 0), c3.math.randomRange(40, 100))
       this.setPositionVec(randomPos)
    }
 }

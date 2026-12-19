@@ -16,7 +16,7 @@ c3.init({
       this.mesh.setMaterialType(this.const.MaterialTypePhong)
       this.camera.setPosition(0, 0, 20)
       this.objects.create(c3.types.light)
-      this.objects.create(c3.types.model, { pos: new c3.Vector(0, 0, 0) })
+      this.objects.create(c3.types.model, { pos: c3.Vector(0, 0, 0) })
    },
    
    step: () => {

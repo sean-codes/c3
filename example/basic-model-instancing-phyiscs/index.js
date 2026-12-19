@@ -37,16 +37,16 @@ c3.init({
    init: function() {
       this.mesh.setMaterialType(this.const.MaterialTypePhong)
       this.objects.create(c3.types.light)
-      this.objects.create(c3.types.camera, { pos: new c3.Vector(0, 0, 25)})
-      // this.objects.create(c3.types.camera, { pos: new c3.Vector(0, 0, 50)})
+      this.objects.create(c3.types.camera, { pos: c3.Vector(0, 0, 25)})
+      // this.objects.create(c3.types.camera, { pos: c3.Vector(0, 0, 50)})
       
       const startTime = Date.now()
       
-      // this.objects.create(c3.types.exampleInstanceTraverse, { pos: new c3.Vector(0, 4, 0), scale: 1, })
-      // this.objects.create(c3.types.exampleInstance, { pos: new c3.Vector(-10, 4, 0), scale: 1, })
-      // this.objects.create(c3.types.exampleInstance, { pos: new c3.Vector(0, 0, 0), scale: 0.75, })
-      this.objects.create(c3.types.exampleCloneTraverse, { pos: new c3.Vector(0, -4, 0), scale: 1, })
-      // this.objects.create(c3.types.exampleClone, { pos: new c3.Vector(0, -8, 0), scale: 1, })
+      // this.objects.create(c3.types.exampleInstanceTraverse, { pos: c3.Vector(0, 4, 0), scale: 1, })
+      // this.objects.create(c3.types.exampleInstance, { pos: c3.Vector(-10, 4, 0), scale: 1, })
+      // this.objects.create(c3.types.exampleInstance, { pos: c3.Vector(0, 0, 0), scale: 0.75, })
+      this.objects.create(c3.types.exampleCloneTraverse, { pos: c3.Vector(0, -4, 0), scale: 1, })
+      // this.objects.create(c3.types.exampleClone, { pos: c3.Vector(0, -8, 0), scale: 1, })
       // const count = 3s
       // const space = 10
       // const offsetX = -(count * space)/2
@@ -56,8 +56,8 @@ c3.init({
       //       const yPos = (offsetX) + y * space
       //       for (let x = 0; x < count; x++) {
       //          const xPos = (offsetX) + x * space
-      //          // this.objects.create(c3.types.model, { pos: new c3.Vector(xPos, 0, 0) })
-      //          this.objects.create(c3.types.model, { pos: new c3.Vector(xPos, yPos, zPos) })
+      //          // this.objects.create(c3.types.model, { pos: c3.Vector(xPos, 0, 0) })
+      //          this.objects.create(c3.types.model, { pos: c3.Vector(xPos, yPos, zPos) })
       //       }
       //    }
       // }

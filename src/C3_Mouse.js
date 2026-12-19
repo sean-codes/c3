@@ -90,8 +90,9 @@ export class C3_Mouse {
       this.movement.x = 0
       this.movement.y = 0
       this.events = []
+
    }
-   
+
    isDown() {
       return this.down
    }
@@ -100,12 +101,20 @@ export class C3_Mouse {
       return this.up
    }
 
+   isHeld() {
+      return this.held
+   }
+
    isRightDown() {
       return this.buttons[2].down
    }
 
    isRightUp() {
       return this.buttons[2].up
+   }
+
+   isRightHeld() {
+      return this.buttons[2].held
    }
 
    raycast() {
@@ -183,5 +192,15 @@ export class C3_Mouse {
    unlock() {
       this.locked = false
       document.exitPointerLock()
+   }
+
+
+
+   hideCursor() {
+      document.body.style.cursor = 'none'
+   }
+
+   showCursor() {
+      document.body.style.cursor = ''
    }
 }

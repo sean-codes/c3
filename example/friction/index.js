@@ -32,10 +32,10 @@ c3.init({
       c3.objects.create(c3.types.light)
       c3.objects.create(c3.types.ground)
       c3.objects.create(c3.types.player, {
-         pos: new c3.Vector(0, 4, 0)
+         pos: c3.Vector(0, 4, 0)
       })
       c3.objects.create(c3.types.platform, {
-         pos: new c3.Vector(4, 0.75, 0)
+         pos: c3.Vector(4, 0.75, 0)
 
       })
 

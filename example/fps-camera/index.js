@@ -26,14 +26,14 @@ c3.init({
    init: function() {
       this.objects.create(c3.types.light)
       this.objects.create(c3.types.player)
-      this.objects.create(c3.types.ground, { pos: new c3.Vector(0, -10, 0) })
+      this.objects.create(c3.types.ground, { pos: c3.Vector(0, -10, 0) })
 
 
       // create random rocks around the ground
       for (var i = 0; i < 20; i++) {
          var x = Math.random() * 100 - 50
          var y = Math.random() * 100 - 50
-         var randomPos = new c3.Vector(x, -8, y);
+         var randomPos = c3.Vector(x, -8, y);
          this.objects.create(c3.types.rock, { pos: randomPos })
       }
    },

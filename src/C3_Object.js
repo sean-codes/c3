@@ -197,7 +197,7 @@ export class C3_Object {
       return this.origin.getWorldDirection(new THREE.Vector3())
    }
 
-   getDirectionCross(up = new c3.Vector(0, 1, 0)) {
+   getDirectionCross(up = c3.Vector(0, 1, 0)) {
       var direction = this.getDirection()
       return direction.cross(up).normalize()
    }
